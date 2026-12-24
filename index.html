@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G. Shivaji — AI/ML Engineer &amp; Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of G. Shivaji — AI/ML Engineer & Data Science undergraduate specializing in Generative AI, RAG pipelines, LLM agents, OCR, and computer vision. Available full-time from 1 January 2027." />
+  <meta property="og:title" content="G. Shivaji — AI/ML Engineer | Generative AI & RAG" />
+  <meta property="og:description" content="Top 50 / 7,500+ AI Skill Contest · Infosys Springboard Team Lead · 200+ LeetCode · End-to-end RAG, LLM Agent & Computer Vision portfolio." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#06070a" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307090e'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23f8fafc' font-family='system-ui,sans-serif' font-weight='700' font-size='26'%3EGS%3C/text%3E%3C/svg%3E" />
+
+  <!-- Typography: Space Grotesk + Inter + JetBrains Mono + Instrument Serif (graceful offline fallback) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Accessible skip link -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Ultra-brief Cinematic Intro Curtain -->
+  <div id="intro-curtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-monogram">G. SHIVAJI</div>
+      <div class="intro-line"></div>
+      <div class="intro-sub">AI / ML &nbsp;·&nbsp; GENERATIVE AI &nbsp;·&nbsp; RAG SYSTEMS</div>
+    </div>
+  </div>
+
+  <!-- Subtle grain overlay & ambient gradient orbs -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- Custom Magnetic Cursor (desktop pointer only) -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Scroll Progress Rail -->
+  <div class="scroll-progress-wrap" aria-hidden="true">
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </div>
+
+  <!-- Top Minimal Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="G. Shivaji home">
+        <span class="brand-mark">GS</span>
+        <span class="brand-meta">
+          <span class="brand-name">G. SHIVAJI</span>
+          <span class="brand-role">AI / ML Engineer</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#about" data-nav-link>About</a>
+        <a href="#experience" data-nav-link>Experience</a>
+        <a href="#projects" data-nav-link>Projects</a>
+        <a href="#skills" data-nav-link>Skills</a>
+        <a href="#achievements" data-nav-link>Honors</a>
+        <a href="#contact" data-nav-link>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="cmd-trigger" class="icon-pill" type="button" aria-label="Open command palette (Ctrl+K)" title="Quick search (Ctrl+K)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="cmd-label">Search</span>
+          <kbd>⌘K</kbd>
+        </button>
+
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Switch theme (Obsidian / Emerald / Paper)">
+          <svg id="theme-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button id="resume-open-top" class="btn btn-sm btn-primary magnetic" type="button">
+          <span>Resume</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+        </button>
+
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile slide-down nav -->
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#about">About &amp; Architecture</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects Lab</a>
+      <a href="#skills">Skills Matrix</a>
+      <a href="#achievements">Honors &amp; LeetCode</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button type="button" id="mobile-resume-btn" class="btn btn-primary btn-full">View Printable Resume</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO — INTERACTIVE EMBEDDING CONSTELLATION + KINETIC TYPE
+    ============================================================= -->
+    <section class="hero" aria-label="Introduction">
+      <canvas id="neural-canvas" class="neural-canvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="availability-pill reveal-hero" style="--d: 0.05s">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Available full-time from <strong>1 January 2027</strong></span>
+          </div>
+
+          <p class="hero-eyebrow reveal-hero" style="--d: 0.12s">
+            <span>Tirupati, India</span>
+            <span class="sep">·</span>
+            <span>AI / ML Engineering Portfolio</span>
+          </p>
+
+          <h1 class="hero-title reveal-hero" style="--d: 0.18s">
+            <span class="title-line">G. SHIVAJI</span>
+            <span class="title-accent serif-italic">builds grounded</span>
+            <span class="title-line title-dynamic-wrap">
+              <span id="role-ticker" class="role-ticker">AI/ML Engineer</span><span class="typing-caret" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero-desc reveal-hero" style="--d: 0.26s">
+            Computer Science undergraduate crafting production-minded
+            <strong>RAG pipelines</strong>, <strong>Pydantic-validated LLM agents</strong>,
+            <strong>OCR document intelligence</strong>, and <strong>computer vision</strong> apps.
+            From leading a 5-member Infosys Springboard team to ranking <strong>Top 50 among 7,500+</strong> candidates.
+          </p>
+
+          <div class="hero-cta-row reveal-hero" style="--d: 0.34s">
+            <a href="#projects" class="btn btn-primary btn-lg magnetic">
+              <span>Explore Live Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+
+            <button id="hero-ask-ai" type="button" class="btn btn-glass btn-lg magnetic">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+              <span>Ask Shivaji AI</span>
+            </button>
+
+            <button id="hero-copy-email" type="button" class="btn btn-ghost btn-lg magnetic" data-copy="shivas35147@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+
+          <div class="hero-social-row reveal-hero" style="--d: 0.42s">
+            <a id="link-linkedin-hero" href="#" target="_blank" rel="noopener noreferrer" class="social-chip magnetic">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a id="link-github-hero" href="#" target="_blank" rel="noopener noreferrer" class="social-chip magnetic">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a id="link-leetcode-hero" href="#" target="_blank" rel="noopener noreferrer" class="social-chip magnetic">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></svg>
+              <span>LeetCode</span>
+            </a>
+            <span class="social-divider" aria-hidden="true"></span>
+            <span class="canvas-hint">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/></svg>
+              Move cursor to perturb vectors
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Hero Glass Telemetry Card -->
+        <aside class="hero-card spotlight-card reveal-hero" style="--d: 0.30s" aria-label="Candidate snapshot">
+          <div class="hc-header">
+            <span class="hc-status">
+              <span class="hc-dot"></span>
+              <span>PROFILE.JSON</span>
+            </span>
+            <span class="hc-badge">SCHEMA VALID</span>
+          </div>
+
+          <div class="hc-code" aria-hidden="true">
+            <div class="code-line"><span class="tk-p">{</span></div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"candidate"</span>: <span class="tk-s">"G. Shivaji"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"focus"</span>: [<span class="tk-s">"AI/ML"</span>, <span class="tk-s">"RAG"</span>, <span class="tk-s">"Agents"</span>],</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"leadership"</span>: <span class="tk-s">"5-member Infosys team"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"rank"</span>: <span class="tk-s">"Top 50 / 7,500+"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"rag_latency"</span>: <span class="tk-n">"&lt;1.5s"</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"cgpa"</span>: <span class="tk-n">8.69</span>,</div>
+            <div class="code-line">&nbsp;&nbsp;<span class="tk-k">"available"</span>: <span class="tk-s">"2027-01-01"</span></div>
+            <div class="code-line"><span class="tk-p">}</span></div>
+          </div>
+
+          <div class="hc-divider"></div>
+
+          <div class="hc-quick-stats" id="hero-metrics">
+            <!-- Populated dynamically from PORTFOLIO_DATA.metrics -->
+          </div>
+        </aside>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+        <span>SCROLL</span>
+        <span class="scroll-cue-line"></span>
+      </a>
+    </section>
+
+    <!-- Infinite Precision Ticker -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>PYTHON</span><span class="m-dot">✦</span>
+        <span>GENERATIVE AI</span><span class="m-dot">✦</span>
+        <span>RAG PIPELINES</span><span class="m-dot">✦</span>
+        <span>LLM AGENTS</span><span class="m-dot">✦</span>
+        <span>CHROMADB</span><span class="m-dot">✦</span>
+        <span>PYDANTIC</span><span class="m-dot">✦</span>
+        <span>TESSERACT OCR</span><span class="m-dot">✦</span>
+        <span>OPENCV &amp; GLCM</span><span class="m-dot">✦</span>
+        <span>PYTORCH</span><span class="m-dot">✦</span>
+        <span>LANGCHAIN</span><span class="m-dot">✦</span>
+        <span>FAST &amp; GROUNDED</span><span class="m-dot">✦</span>
+        <!-- duplicate for seamless loop -->
+        <span>PYTHON</span><span class="m-dot">✦</span>
+        <span>GENERATIVE AI</span><span class="m-dot">✦</span>
+        <span>RAG PIPELINES</span><span class="m-dot">✦</span>
+        <span>LLM AGENTS</span><span class="m-dot">✦</span>
+        <span>CHROMADB</span><span class="m-dot">✦</span>
+        <span>PYDANTIC</span><span class="m-dot">✦</span>
+        <span>TESSERACT OCR</span><span class="m-dot">✦</span>
+        <span>OPENCV &amp; GLCM</span><span class="m-dot">✦</span>
+        <span>PYTORCH</span><span class="m-dot">✦</span>
+        <span>LANGCHAIN</span><span class="m-dot">✦</span>
+        <span>FAST &amp; GROUNDED</span><span class="m-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         ABOUT & INTERACTIVE AI ARCHITECTURE PIPELINE
+    ============================================================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 &nbsp;/&nbsp; ENGINEERING DNA</span>
+          <h2 class="section-title">How I architect <span class="serif-italic">reliable AI systems</span></h2>
+          <p class="section-subtitle">
+            I don't just wrap API prompts — I build end-to-end pipelines from messy PDFs, images, and emails
+            all the way to vector retrieval, tool-calling guardrails, automated tests, and clean user apps.
+          </p>
+        </div>
+
+        <div class="bento-about">
+          <div class="about-summary-card spotlight-card reveal">
+            <div class="card-label">Executive Summary</div>
+            <p class="about-lead">
+              Computer Science undergraduate focused on <strong>AI/ML Engineering</strong> and <strong>Data Science</strong>.
+              Hands-on building OCR-driven document intelligence, ChromaDB semantic retrieval, schema-strict LLM agents,
+              and classical computer vision classifiers.
+            </p>
+            <div class="about-highlights">
+              <div class="ah-item">
+                <span class="ah-num">01</span>
+                <div>
+                  <strong>Structured Reliability</strong>
+                  <p>Pydantic schemas, numerical validation checks, and 19 pytest tests keep LLM workflows predictable.</p>
+                </div>
+              </div>
+              <div class="ah-item">
+                <span class="ah-num">02</span>
+                <div>
+                  <strong>Production Latency Focus</strong>
+                  <p>Tuned RAG query pipelines to &lt;1.5s reported response times with source-cited answers.</p>
+                </div>
+              </div>
+              <div class="ah-item">
+                <span class="ah-num">03</span>
+                <div>
+                  <strong>Proven Leadership</strong>
+                  <p>Coordinated a 5-member Infosys Springboard team and presented to ~1,000 interns &amp; 3 reps.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Pipeline Visualizer -->
+          <div class="pipeline-card spotlight-card reveal">
+            <div class="pipeline-top">
+              <div>
+                <div class="card-label">Interactive Blueprint</div>
+                <h3 class="pipeline-heading">End-to-End AI Pipeline</h3>
+              </div>
+              <span class="pipeline-hint">Click any stage to inspect</span>
+            </div>
+
+            <div class="pipeline-stages" id="pipeline-stages" role="tablist" aria-label="AI Architecture stages">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="pipeline-inspector" id="pipeline-inspector" role="tabpanel">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE — INFOSYS SPRINGBOARD SPOTLIGHT
+    ============================================================= -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 &nbsp;/&nbsp; EXPERIENCE</span>
+          <h2 class="section-title">Leading real-world <span class="serif-italic">RAG delivery</span></h2>
+          <p class="section-subtitle">
+            Hands-on team leadership, system optimization, and high-visibility presentation experience.
+          </p>
+        </div>
+
+        <div id="experience-container" class="reveal">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS LAB — FILTERABLE BENTO + INTERACTIVE SIMULATORS
+    ============================================================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-kicker">03 &nbsp;/&nbsp; SELECTED WORK</span>
+            <h2 class="section-title">Interactive <span class="serif-italic">Projects Lab</span></h2>
+            <p class="section-subtitle">
+              Open any project to explore architecture notes and run an interactive preview of its workflow.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All (4)</button>
+            <button class="filter-btn" type="button" data-filter="genai" role="tab" aria-selected="false">GenAI &amp; LLM</button>
+            <button class="filter-btn" type="button" data-filter="rag" role="tab" aria-selected="false">RAG &amp; OCR</button>
+            <button class="filter-btn" type="button" data-filter="agents" role="tab" aria-selected="false">AI Agents</button>
+            <button class="filter-btn" type="button" data-filter="cv" role="tab" aria-selected="false">Computer Vision</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS MATRIX — CROSS-LINKED TO PROJECTS
+    ============================================================= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-kicker">04 &nbsp;/&nbsp; TECHNICAL ARSENAL</span>
+            <h2 class="section-title">Skills &amp; <span class="serif-italic">tooling graph</span></h2>
+            <p class="section-subtitle">
+              Hover or click any skill used in a project to see where it was applied in production code.
+            </p>
+          </div>
+          <div id="skill-match-banner" class="skill-match-banner" aria-live="polite">
+            <span class="smb-dot"></span>
+            <span id="skill-match-text">Select a skill chip to highlight matching projects</span>
+          </div>
+        </div>
+
+        <div id="skills-grid" class="skills-grid reveal">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ACHIEVEMENTS, CERTIFICATIONS & LEETCODE
+    ============================================================= -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 &nbsp;/&nbsp; HONORS &amp; CREDENTIALS</span>
+          <h2 class="section-title">Proof of <span class="serif-italic">rigor &amp; consistency</span></h2>
+          <p class="section-subtitle">
+            Competitive AI ranking, structured 100+ hour Infosys training, and daily algorithmic discipline.
+          </p>
+        </div>
+
+        <div id="achievements-grid" class="achievements-grid reveal">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EDUCATION TIMELINE
+    ============================================================= -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">06 &nbsp;/&nbsp; EDUCATION</span>
+          <h2 class="section-title">Academic <span class="serif-italic">foundation</span></h2>
+        </div>
+
+        <div id="education-timeline" class="education-timeline reveal">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT & RECRUITER QUICK-ACTION HUB
+    ============================================================= -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card spotlight-card reveal">
+          <div class="contact-glow" aria-hidden="true"></div>
+          <div class="contact-top">
+            <div>
+              <span class="section-kicker">07 &nbsp;/&nbsp; LET'S BUILD TOGETHER</span>
+              <h2 class="contact-title">
+                Ready for your <span class="serif-italic">AI/ML team</span><br />
+                from 1 January 2027.
+              </h2>
+              <p class="contact-desc">
+                Seeking entry-level AI/ML Engineer and Data Science opportunities.
+                Reach out directly, copy contact details in one click, or share this portfolio link.
+              </p>
+            </div>
+            <div class="contact-status-box">
+              <div class="csb-row">
+                <span class="pulse-dot"></span>
+                <span>Open for Interviews</span>
+              </div>
+              <div class="csb-meta">Response target: &lt;24 hours</div>
+              <div class="csb-meta">Location: Tirupati, AP, India</div>
+            </div>
+          </div>
+
+          <div class="contact-actions-grid">
+            <button type="button" class="contact-tile magnetic" data-copy="shivas35147@gmail.com">
+              <span class="ct-label">Email (click to copy)</span>
+              <span class="ct-value">shivas35147@gmail.com</span>
+              <span class="ct-action">Copy →</span>
+            </button>
+
+            <button type="button" class="contact-tile magnetic" data-copy="+91 8885452700">
+              <span class="ct-label">Phone (click to copy)</span>
+              <span class="ct-value">+91 8885452700</span>
+              <span class="ct-action">Copy →</span>
+            </button>
+
+            <a class="contact-tile magnetic" href="mailto:shivas35147@gmail.com?subject=AI%2FML%20Engineer%20Opportunity%20%E2%80%94%20G.%20Shivaji&body=Hi%20Shivaji%2C%0A%0AWe%20reviewed%20your%20portfolio%20and%20would%20love%20to%20schedule%20a%20conversation%20regarding%20an%20AI%2FML%20Engineer%20%2F%20Data%20Science%20role.%0A%0ABest%20regards%2C">
+              <span class="ct-label">Recruiter Fast-Track</span>
+              <span class="ct-value">Send Interview Invite</span>
+              <span class="ct-action">Open Mail →</span>
+            </a>
+
+            <button type="button" class="contact-tile magnetic" id="contact-resume-btn">
+              <span class="ct-label">ATS-Friendly Copy</span>
+              <span class="ct-value">Print / Save Resume PDF</span>
+              <span class="ct-action">Open View →</span>
+            </button>
+          </div>
+
+          <div class="contact-bottom-row">
+            <div class="footer-links">
+              <a id="link-linkedin-footer" href="#" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a id="link-github-footer" href="#" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a id="link-leetcode-footer" href="#" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+              <button type="button" id="share-portfolio-btn" class="link-btn">Copy Portfolio Link ↗</button>
+            </div>
+            <span class="footer-copy">© 2026–2027 G. Shivaji · Crafted with precision</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Bottom Action Dock -->
+  <div class="floating-dock" role="navigation" aria-label="Quick actions dock">
+    <a href="#top" class="dock-btn" title="Top">Top</a>
+    <a href="#projects" class="dock-btn" title="Projects">Projects</a>
+    <a href="#skills" class="dock-btn" title="Skills">Skills</a>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button type="button" id="dock-ai-btn" class="dock-btn dock-btn-accent">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg>
+      <span>Ask AI</span>
+    </button>
+  </div>
+
+  <!-- ============================================================
+       MODAL 1: PROJECT CASE STUDY & INTERACTIVE SIMULATOR
+  ============================================================= -->
+  <div id="project-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-panel modal-panel-wide">
+      <button type="button" class="modal-close" data-close-modal="project-modal" aria-label="Close project modal">✕</button>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 2: "ASK SHIVAJI AI" RECRUITER ASSISTANT
+  ============================================================= -->
+  <div id="ai-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
+    <div class="modal-panel modal-panel-ai">
+      <div class="ai-head">
+        <div>
+          <div class="ai-title-row">
+            <span class="ai-badge-dot"></span>
+            <h3 id="ai-modal-title">Ask Shivaji AI</h3>
+            <span class="ai-tag">Grounded on Resume</span>
+          </div>
+          <p class="ai-sub">Instant source-cited answers for recruiters &amp; hiring managers.</p>
+        </div>
+        <button type="button" class="modal-close-inline" data-close-modal="ai-modal" aria-label="Close assistant">✕</button>
+      </div>
+
+      <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+
+      <div id="ai-suggestions" class="ai-suggestions"></div>
+
+      <form id="ai-form" class="ai-form">
+        <input id="ai-input" type="text" placeholder="Ask about RAG latency, projects, LeetCode, or availability..." autocomplete="off" />
+        <button type="submit" class="btn btn-primary btn-sm">Ask</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 3: COMMAND PALETTE (Ctrl+K / ⌘K)
+  ============================================================= -->
+  <div id="cmd-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="modal-panel modal-panel-cmd">
+      <div class="cmd-input-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="cmd-input" type="text" placeholder="Jump to project, copy email, switch theme, or ask AI..." autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div id="cmd-results" class="cmd-results" role="listbox"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 4: PRINTABLE ATS-FRIENDLY RESUME
+  ============================================================= -->
+  <div id="resume-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-panel modal-panel-resume">
+      <div class="resume-toolbar no-print">
+        <span id="resume-modal-title" class="rt-title">G. Shivaji — ATS Resume Preview</span>
+        <div class="rt-actions">
+          <button type="button" id="print-resume-btn" class="btn btn-primary btn-sm">Print / Save PDF</button>
+          <button type="button" class="modal-close-inline" data-close-modal="resume-modal" aria-label="Close resume preview">✕</button>
+        </div>
+      </div>
+      <div id="resume-sheet" class="resume-sheet"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
